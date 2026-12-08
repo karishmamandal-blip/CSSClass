@@ -1,0 +1,65 @@
+
+* {
+      font-family: "Bitcount Grid Double", system-ui;
+
+}
+
+:root{
+  --primary-color: #124199;
+}
+
+div {
+    width: 200px;
+    height: 200px;
+    border: 1px black solid;
+}
+
+.div1 {
+    background-color: var(--primary-color);
+}
+
+.div2 {
+    background-color:var(--primary-color);
+}
+
+.div3 {
+    background-color:var(--primary-color);
+}
+
+/* Typography */
+
+h1 {
+    color: red; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+p {
+    line-height: 3rem;
+    letter-spacing: 4px;
+    text-align: justify;
+    text-transform: uppercase;
+}
+
+button:hover{
+    background-color: red;
+}
+
+input:focus {
+    background-color: blue;
+}
+
+
+@media print {
+   p {
+    display: none;
+   }
+}
+
+@media screen and (max-width:726px) {
+      body {
+        background-color: #124199;
+      }    
+}
+
